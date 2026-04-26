@@ -1,0 +1,2 @@
+# signalshots
+macOS Snapshot Tool
